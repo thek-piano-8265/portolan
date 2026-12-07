@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portolan"
+version = "0.1.0"
+description = "Find what breaks when C/C++ code is ported to QNX 8.0, and generate the QNX build files"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Software Development :: Build Tools",
+               "Operating System :: OS Independent"]
+
+[project.scripts]
+portolan = "portolan.cli:main"
+
+[tool.setuptools]
+packages = ["portolan"]

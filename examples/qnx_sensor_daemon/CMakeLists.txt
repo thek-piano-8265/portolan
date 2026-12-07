@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.13)
+project(sensor_daemon C)
+add_executable(sensor_daemon sensor_daemon.c)
+target_link_libraries(sensor_daemon m)
+install(TARGETS sensor_daemon DESTINATION bin)

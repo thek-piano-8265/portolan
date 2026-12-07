@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.13)
+project(sensor_daemon C)
+add_executable(sensor_daemon sensor_daemon.c)
+if(UNIX AND NOT APPLE)
+  target_link_libraries(sensor_daemon rt m)
+endif()
